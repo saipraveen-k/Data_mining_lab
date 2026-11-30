@@ -1,5 +1,7 @@
 # Data Mining Lab
 
+![Demo](docs/demo.gif)
+
 Lab programs for the Data Mining course. Each script is self-contained (sample data is built in) and prints its results step by step.
 
 | Program | What it covers |
